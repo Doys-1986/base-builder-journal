@@ -146,3 +146,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 75. When building with contract verification, clear user-facing explanations matter as much as the underlying implementation.
 
+76. When building with event indexing, clear user-facing explanations matter as much as the underlying implementation.
+
