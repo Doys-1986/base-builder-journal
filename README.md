@@ -27,3 +27,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 15. Reentrancy and unchecked external calls remain basic risks to review in every Solidity contract.
 
+16. A testnet faucet workflow should be documented so collaborators can reproduce a demo from scratch.
+
