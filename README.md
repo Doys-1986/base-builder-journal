@@ -134,3 +134,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 69. Studying public builder notes is more useful when I compare a working example with a failure case and note the difference.
 
+70. Studying feedback loops is more useful when I compare a working example with a failure case and note the difference.
+
