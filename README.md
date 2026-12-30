@@ -160,3 +160,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 82. When building with gas estimation, clear user-facing explanations matter as much as the underlying implementation.
 
+83. When building with access control, clear user-facing explanations matter as much as the underlying implementation.
+
