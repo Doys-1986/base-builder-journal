@@ -142,3 +142,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 73. Studying rollup fees is more useful when I compare a working example with a failure case and note the difference.
 
+74. When building with Base Sepolia testing, clear user-facing explanations matter as much as the underlying implementation.
+
