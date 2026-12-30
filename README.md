@@ -106,3 +106,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 55. Studying gas estimation is more useful when I compare a working example with a failure case and note the difference.
 
+56. Studying access control is more useful when I compare a working example with a failure case and note the difference.
+
