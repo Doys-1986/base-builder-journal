@@ -7,3 +7,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 2. Base is an Ethereum layer 2, so I will focus on low-cost transactions while keeping Ethereum security assumptions in mind.
 
+3. Wallet UX matters: clear signing prompts and readable transaction summaries help users trust an app.
+
