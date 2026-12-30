@@ -128,3 +128,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 66. Studying signature prompts is more useful when I compare a working example with a failure case and note the difference.
 
+67. Studying account abstraction is more useful when I compare a working example with a failure case and note the difference.
+
