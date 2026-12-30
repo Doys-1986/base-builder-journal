@@ -23,3 +23,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 11. Paymasters and sponsored transactions are worth studying for smoother first-time onboarding.
 12. Indexers help apps query onchain history quickly instead of scanning blocks in the browser.
 13. Small, frequent public notes are a good habit: they show progress and invite useful feedback.
+14. Access control should be explicit in contracts: who can pause, mint, upgrade, or withdraw, and why.
+
