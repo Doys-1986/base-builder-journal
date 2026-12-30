@@ -12,3 +12,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 4. I should test on Base Sepolia before mainnet so mistakes are cheap and repeatable.
 5. Reading contract events is a practical way to build activity feeds without trusting a single frontend.
 
+6. Gas estimates should be shown in plain language, with the native token cost separated from app fees.
+
