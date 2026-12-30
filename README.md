@@ -84,3 +84,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 44. For security reviews, I should write down the goal, the smallest test, and what result would change my mind.
 
+45. For data availability, I should write down the goal, the smallest test, and what result would change my mind.
+
