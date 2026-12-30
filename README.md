@@ -138,3 +138,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 71. Studying security reviews is more useful when I compare a working example with a failure case and note the difference.
 
+72. Studying data availability is more useful when I compare a working example with a failure case and note the difference.
+
