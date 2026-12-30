@@ -186,3 +186,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 95. When building with sponsored transactions, clear user-facing explanations matter as much as the underlying implementation.
 
+96. When building with public builder notes, clear user-facing explanations matter as much as the underlying implementation.
+
