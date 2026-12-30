@@ -168,3 +168,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 86. When building with caching onchain reads, clear user-facing explanations matter as much as the underlying implementation.
 
+87. When building with error messages, clear user-facing explanations matter as much as the underlying implementation.
+
