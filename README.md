@@ -102,3 +102,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 53. Studying Basenames is more useful when I compare a working example with a failure case and note the difference.
 
+54. Studying bridge finality is more useful when I compare a working example with a failure case and note the difference.
+
