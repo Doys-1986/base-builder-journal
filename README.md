@@ -204,3 +204,4 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 22. A good demo includes a reset path, sample data, and a short explanation of what to try first.
 23. Error messages from RPC calls should be translated into actions a user can actually take.
 24. Keeping a changelog helps users see whether an app is maintained and what changed recently.
+25. I should separate read-only exploration from transactions that move assets in every interface.
