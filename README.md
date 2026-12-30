@@ -10,3 +10,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 3. Wallet UX matters: clear signing prompts and readable transaction summaries help users trust an app.
 
 4. I should test on Base Sepolia before mainnet so mistakes are cheap and repeatable.
+5. Reading contract events is a practical way to build activity feeds without trusting a single frontend.
+
