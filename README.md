@@ -158,3 +158,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 81. When building with bridge finality, clear user-facing explanations matter as much as the underlying implementation.
 
+82. When building with gas estimation, clear user-facing explanations matter as much as the underlying implementation.
+
