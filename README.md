@@ -144,3 +144,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 74. When building with Base Sepolia testing, clear user-facing explanations matter as much as the underlying implementation.
 
+75. When building with contract verification, clear user-facing explanations matter as much as the underlying implementation.
+
