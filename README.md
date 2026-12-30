@@ -21,3 +21,4 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 10. Smart wallets and passkeys can reduce seed-phrase friction for everyday consumer apps.
 11. Paymasters and sponsored transactions are worth studying for smoother first-time onboarding.
+12. Indexers help apps query onchain history quickly instead of scanning blocks in the browser.
