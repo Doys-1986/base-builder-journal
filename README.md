@@ -72,3 +72,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 38. For transaction receipts, I should write down the goal, the smallest test, and what result would change my mind.
 
+39. For signature prompts, I should write down the goal, the smallest test, and what result would change my mind.
+
