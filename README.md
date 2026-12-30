@@ -5,3 +5,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 1. Started this journal to document learning and building on Base in public, one small note at a time.
 
+2. Base is an Ethereum layer 2, so I will focus on low-cost transactions while keeping Ethereum security assumptions in mind.
+
