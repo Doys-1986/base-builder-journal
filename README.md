@@ -184,3 +184,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 94. When building with account abstraction, clear user-facing explanations matter as much as the underlying implementation.
 
+95. When building with sponsored transactions, clear user-facing explanations matter as much as the underlying implementation.
+
