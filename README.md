@@ -166,3 +166,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 85. When building with RPC reliability, clear user-facing explanations matter as much as the underlying implementation.
 
+86. When building with caching onchain reads, clear user-facing explanations matter as much as the underlying implementation.
+
