@@ -120,3 +120,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 62. Studying test coverage is more useful when I compare a working example with a failure case and note the difference.
 
+63. Studying deployment checklists is more useful when I compare a working example with a failure case and note the difference.
+
