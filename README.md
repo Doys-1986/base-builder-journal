@@ -176,3 +176,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 90. When building with deployment checklists, clear user-facing explanations matter as much as the underlying implementation.
 
+91. When building with monitoring and alerts, clear user-facing explanations matter as much as the underlying implementation.
+
