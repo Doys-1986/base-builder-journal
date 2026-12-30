@@ -180,3 +180,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 92. When building with transaction receipts, clear user-facing explanations matter as much as the underlying implementation.
 
+93. When building with signature prompts, clear user-facing explanations matter as much as the underlying implementation.
+
