@@ -54,3 +54,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 29. For access control, I should write down the goal, the smallest test, and what result would change my mind.
 
+30. For reentrancy checks, I should write down the goal, the smallest test, and what result would change my mind.
+
