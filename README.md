@@ -199,3 +199,4 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 18. Onchain identity works best when profile data is portable across apps instead of locked to one site.
 
 19. I want to learn how attestations can record builder milestones without exposing private data.
+20. ERC-20 approvals should be scoped and reviewed; unlimited approvals are convenient but risky.
