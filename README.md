@@ -130,3 +130,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 67. Studying account abstraction is more useful when I compare a working example with a failure case and note the difference.
 
+68. Studying sponsored transactions is more useful when I compare a working example with a failure case and note the difference.
+
