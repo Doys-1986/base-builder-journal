@@ -38,3 +38,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 21. For contract verification, I should write down the goal, the smallest test, and what result would change my mind.
 
+22. For event indexing, I should write down the goal, the smallest test, and what result would change my mind.
+
