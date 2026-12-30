@@ -80,3 +80,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 42. For public builder notes, I should write down the goal, the smallest test, and what result would change my mind.
 
+43. For feedback loops, I should write down the goal, the smallest test, and what result would change my mind.
+
