@@ -114,3 +114,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 59. Studying caching onchain reads is more useful when I compare a working example with a failure case and note the difference.
 
+60. Studying error messages is more useful when I compare a working example with a failure case and note the difference.
+
