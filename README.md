@@ -32,3 +32,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 17. Bridge UX should warn about finality and withdrawal timing instead of hiding those details.
 18. Onchain identity is easier to use when names, avatars, and profiles resolve consistently across apps.
 
+19. Reading Base documentation in small sections helps me connect fees, finality, and account abstraction.
+
