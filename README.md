@@ -170,3 +170,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 87. When building with error messages, clear user-facing explanations matter as much as the underlying implementation.
 
+88. When building with README documentation, clear user-facing explanations matter as much as the underlying implementation.
+
