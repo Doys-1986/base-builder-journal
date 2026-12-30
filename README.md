@@ -17,3 +17,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 7. A public README should explain what an app does, how to run it, and what is still experimental.
 8. Contract verification on a block explorer makes source code easier for users and other builders to audit.
 
+9. Basenames can make addresses more human-readable, which helps when sharing profiles and app identities.
+
