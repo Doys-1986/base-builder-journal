@@ -110,3 +110,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 57. Studying reentrancy checks is more useful when I compare a working example with a failure case and note the difference.
 
+58. Studying RPC reliability is more useful when I compare a working example with a failure case and note the difference.
+
