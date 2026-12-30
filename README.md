@@ -178,3 +178,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 91. When building with monitoring and alerts, clear user-facing explanations matter as much as the underlying implementation.
 
+92. When building with transaction receipts, clear user-facing explanations matter as much as the underlying implementation.
+
