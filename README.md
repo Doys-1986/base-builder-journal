@@ -78,3 +78,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 41. For sponsored transactions, I should write down the goal, the smallest test, and what result would change my mind.
 
+42. For public builder notes, I should write down the goal, the smallest test, and what result would change my mind.
+
