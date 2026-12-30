@@ -118,3 +118,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 61. Studying README documentation is more useful when I compare a working example with a failure case and note the difference.
 
+62. Studying test coverage is more useful when I compare a working example with a failure case and note the difference.
+
