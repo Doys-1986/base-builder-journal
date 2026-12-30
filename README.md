@@ -194,3 +194,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 99. When building with data availability, clear user-facing explanations matter as much as the underlying implementation.
 
+100. When building with rollup fees, clear user-facing explanations matter as much as the underlying implementation.
+
