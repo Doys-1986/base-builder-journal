@@ -20,3 +20,4 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 9. Basenames can make addresses more human-readable, which helps when sharing profiles and app identities.
 
 10. Smart wallets and passkeys can reduce seed-phrase friction for everyday consumer apps.
+11. Paymasters and sponsored transactions are worth studying for smoother first-time onboarding.
