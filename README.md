@@ -201,3 +201,4 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 19. I want to learn how attestations can record builder milestones without exposing private data.
 20. ERC-20 approvals should be scoped and reviewed; unlimited approvals are convenient but risky.
 21. NFT metadata should stay available even if a frontend goes offline, so storage choices matter.
+22. A good demo includes a reset path, sample data, and a short explanation of what to try first.
