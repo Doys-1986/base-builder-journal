@@ -164,3 +164,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 84. When building with reentrancy checks, clear user-facing explanations matter as much as the underlying implementation.
 
+85. When building with RPC reliability, clear user-facing explanations matter as much as the underlying implementation.
+
