@@ -15,3 +15,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 6. Gas estimates should be shown in plain language, with the native token cost separated from app fees.
 
 7. A public README should explain what an app does, how to run it, and what is still experimental.
+8. Contract verification on a block explorer makes source code easier for users and other builders to audit.
+
