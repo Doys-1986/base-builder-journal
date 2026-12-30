@@ -174,3 +174,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 89. When building with test coverage, clear user-facing explanations matter as much as the underlying implementation.
 
+90. When building with deployment checklists, clear user-facing explanations matter as much as the underlying implementation.
+
