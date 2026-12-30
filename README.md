@@ -132,3 +132,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 68. Studying sponsored transactions is more useful when I compare a working example with a failure case and note the difference.
 
+69. Studying public builder notes is more useful when I compare a working example with a failure case and note the difference.
+
