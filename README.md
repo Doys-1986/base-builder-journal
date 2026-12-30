@@ -25,3 +25,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 13. Small, frequent public notes are a good habit: they show progress and invite useful feedback.
 14. Access control should be explicit in contracts: who can pause, mint, upgrade, or withdraw, and why.
 
+15. Reentrancy and unchecked external calls remain basic risks to review in every Solidity contract.
+
