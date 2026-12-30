@@ -58,3 +58,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 31. For RPC reliability, I should write down the goal, the smallest test, and what result would change my mind.
 
+32. For caching onchain reads, I should write down the goal, the smallest test, and what result would change my mind.
+
