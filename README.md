@@ -124,3 +124,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 64. Studying monitoring and alerts is more useful when I compare a working example with a failure case and note the difference.
 
+65. Studying transaction receipts is more useful when I compare a working example with a failure case and note the difference.
+
