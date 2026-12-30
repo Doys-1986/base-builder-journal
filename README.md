@@ -29,3 +29,4 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 16. A testnet faucet workflow should be documented so collaborators can reproduce a demo from scratch.
 
+17. Bridge UX should warn about finality and withdrawal timing instead of hiding those details.
