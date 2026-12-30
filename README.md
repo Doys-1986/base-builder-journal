@@ -64,3 +64,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 34. For README documentation, I should write down the goal, the smallest test, and what result would change my mind.
 
+35. For test coverage, I should write down the goal, the smallest test, and what result would change my mind.
+
