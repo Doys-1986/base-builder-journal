@@ -188,3 +188,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 96. When building with public builder notes, clear user-facing explanations matter as much as the underlying implementation.
 
+97. When building with feedback loops, clear user-facing explanations matter as much as the underlying implementation.
+
