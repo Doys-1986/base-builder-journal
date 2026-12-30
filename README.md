@@ -60,3 +60,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 32. For caching onchain reads, I should write down the goal, the smallest test, and what result would change my mind.
 
+33. For error messages, I should write down the goal, the smallest test, and what result would change my mind.
+
