@@ -46,3 +46,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 25. For smart wallets, I should write down the goal, the smallest test, and what result would change my mind.
 
+26. For Basenames, I should write down the goal, the smallest test, and what result would change my mind.
+
