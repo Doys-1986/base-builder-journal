@@ -172,3 +172,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 88. When building with README documentation, clear user-facing explanations matter as much as the underlying implementation.
 
+89. When building with test coverage, clear user-facing explanations matter as much as the underlying implementation.
+
