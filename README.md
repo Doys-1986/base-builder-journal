@@ -44,3 +44,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 24. For paymasters, I should write down the goal, the smallest test, and what result would change my mind.
 
+25. For smart wallets, I should write down the goal, the smallest test, and what result would change my mind.
+
