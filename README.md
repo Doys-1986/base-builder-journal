@@ -162,3 +162,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 83. When building with access control, clear user-facing explanations matter as much as the underlying implementation.
 
+84. When building with reentrancy checks, clear user-facing explanations matter as much as the underlying implementation.
+
