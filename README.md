@@ -154,3 +154,5 @@ A public journal of learning and building on Base: notes, experiments, and lesso
 
 79. When building with smart wallets, clear user-facing explanations matter as much as the underlying implementation.
 
+80. When building with Basenames, clear user-facing explanations matter as much as the underlying implementation.
+
